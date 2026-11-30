@@ -34,8 +34,8 @@ I build applications that solve concrete problems: working with data, automating
 | Event | Result | Project |
 |---|---|---|
 | **Genesis.exe**, Nov 2026 | 🥈 2nd Place · Offline Final, KSM (КазСтекло Монтаж) case (team Vtiposhniki) | [GlassFlow](https://github.com/Mustiks07/GlassFlow) (final) · [AuditLab](https://github.com/Mustiks07/AuditLab) (qualifier) |
-| **Data Challenge Hackathon** (NU Impact Foundation × Freedom × ADSL), Nov 2026 | 🏅 Top 50 / 250 teams · passed selection and pitched to the jury (team Vtiposhniki) | CQA |
-| **Business Cup 2.0** by Zimran, Nov 2026 | 🌿 Participant (team Vtiposhniki) | Headroom |
+| **Data Challenge Hackathon** (NU Impact Foundation × Freedom × ADSL), Nov 2026 | 🏅 Top 50 / 250 teams · passed selection and pitched to the jury (team Vtiposhniki) | [**CQA**](https://github.com/Mustiks07/Vtiposhniki) |
+| **Business Cup 2.0** by Zimran, Nov 2026 | 🌿 Participant (team Vtiposhniki) | [**Headroom**](https://github.com/Mustiks07/headroom) |
 
 ---
 
