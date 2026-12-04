@@ -6,11 +6,22 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Myrzabek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/myrzabek-sattarov-70b18844a/"><img src="https://img.shields.io/badge/LinkedIn-Myrzabek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://t.me/jegsnvx"><img src="https://img.shields.io/badge/Telegram-@jegsnvx-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
-I build applications that solve concrete problems: working with data, automating processes and making complex information easy to understand. Web apps, Telegram bots, interactive maps and computer-vision tools.
+I build applications that solve concrete problems: working with data, automating processes and making complex information easy to understand. Web apps, Telegram bots, interactive maps, computer-vision tools and AI trained from scratch.
+
+---
+
+## 🏆 Achievements
+
+| | Event | Project |
+|---|---|---|
+| 🥇 **1st place** | **IT-FEST 2026 · Turing Arena** (Dec 2026), EXPO Astana | [**Mira**](https://github.com/Ilias-AK/Mira): offline chatbot the audience had to tell apart from two real people. Own Transformer and tokenizer trained from scratch, no pretrained LLMs or external APIs |
+| 🥈 **2nd place** | **Genesis.exe** (Nov 2026) · Offline Final, KSM (КазСтекло Монтаж) case | [**GlassFlow**](https://github.com/Mustiks07/GlassFlow): glass-shop workspace with offcut matching and cutting optimization (team Vtiposhniki) · qualifier: [AuditLab](https://github.com/Mustiks07/AuditLab) |
+| 🏅 **Top 50 / 250 teams** | **Data Challenge Hackathon** (NU Impact Foundation × Freedom × ADSL), Nov 2026 | [**CQA**](https://github.com/Mustiks07/Vtiposhniki): AI quality control for customer chats; passed selection and pitched to the jury (team Vtiposhniki) |
+| 🌿 **Participant** | **Business Cup 2.0** by Zimran (Nov 2026) | [**Headroom**](https://github.com/Mustiks07/headroom): shows what a client offer really adds to a household budget (team Vtiposhniki) |
 
 ---
 
@@ -18,6 +29,7 @@ I build applications that solve concrete problems: working with data, automating
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Mira**](https://github.com/Ilias-AK/Mira) <br>👥 *team project · 🥇 1st place at IT-FEST 2026 Turing Arena* | Offline chatbot that plays a 20-year-old student so the audience can't tell it from two real people. No pretrained LLMs, no external APIs: our own BPE tokenizer and ~20M-parameter Transformer trained from scratch (Russian Wikipedia + open dialogue data), an intent model over ~3,500 topics, a team-written persona with ~8,000 answer topics and follow-up chains, conversation memory and mental math. Answers in ~40 ms on a laptop CPU | Python · PyTorch · Transformer from scratch · BPE tokenizer · HTML · JavaScript |
 | [**GlassFlow**](https://github.com/Mustiks07/GlassFlow) <br>👥 *team project · 🥈 2nd place at Genesis.exe* | Glass-shop workspace for KSM (КазСтекло Монтаж): prices a request, finds a matching offcut in stock, optimizes cutting (~59% of order area covered from offcuts, 0 placement errors) and reserves pieces atomically. Also sale cards for free offcuts and client reminders. I built the cutting and inventory engine | Python · FastAPI · SQLAlchemy · SQLite · SciPy (HiGHS MILP) · OR-Tools CP-SAT · React · TypeScript · Vite · PyInstaller |
 | [**AuditLab**](https://github.com/Mustiks07/AuditLab) <br>👥 *team project · Genesis.exe qualifier* | Test lab for AI financial auditors: generates companies with documents and ledgers containing four error types, runs auditor agents in isolated Docker containers, and checks each conclusion against source documents with an independent recalculation | Python · FastAPI · DuckDB · SQLite · Docker · React · TypeScript |
 | [**Headroom**](https://github.com/Mustiks07/headroom) <br>👥 *team project* | Shows what a client offer really adds to a household after costs, taxes and health insurance | Next.js · TypeScript |
@@ -29,20 +41,10 @@ I build applications that solve concrete problems: working with data, automating
 
 ---
 
-## 🏁 Hackathons
-
-| Event | Result | Project |
-|---|---|---|
-| **Genesis.exe**, Nov 2026 | 🥈 2nd Place · Offline Final, KSM (КазСтекло Монтаж) case (team Vtiposhniki) | [GlassFlow](https://github.com/Mustiks07/GlassFlow) (final) · [AuditLab](https://github.com/Mustiks07/AuditLab) (qualifier) |
-| **Data Challenge Hackathon** (NU Impact Foundation × Freedom × ADSL), Nov 2026 | 🏅 Top 50 / 250 teams · passed selection and pitched to the jury (team Vtiposhniki) | [**CQA**](https://github.com/Mustiks07/Vtiposhniki) |
-| **Business Cup 2.0** by Zimran, Nov 2026 | 🌿 Participant (team Vtiposhniki) | [**Headroom**](https://github.com/Mustiks07/headroom) |
-
----
-
 ## 🛠 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,py,js,ts,java,cpp,html,css,dotnet,react,nextjs,nodejs,fastapi,postgres,sqlite,docker,git,github,vercel,threejs,opencv" alt="Tech stack icons">
+  <img src="https://skillicons.dev/icons?i=cs,py,js,ts,java,cpp,html,css,dotnet,react,nextjs,nodejs,fastapi,pytorch,postgres,sqlite,docker,git,github,vercel,threejs,opencv" alt="Tech stack icons">
 </p>
 
 | | |
@@ -53,12 +55,12 @@ I build applications that solve concrete problems: working with data, automating
 | **Bots & integrations** | aiogram 3 · FSM · Kaspi payments · 2GIS data parsing |
 | **Databases** | SQL Server · PostgreSQL · SQLite |
 | **Computer vision & desktop** | OpenCV · MediaPipe · PySide6 · QML · FFmpeg |
-| **AI** | Local LLMs (Qwen3) · structured JSON output handling · LLM integrations · AI assistants |
+| **AI** | PyTorch · Transformers trained from scratch · BPE tokenizers · intent classification · model evaluation & red-teaming · Local LLMs (Qwen3) · structured JSON output handling · LLM integrations |
 | **Tools** | Git · GitHub · Docker · GitHub Pages · Vercel |
 
 ---
 
 ## 📫 Contact
 
-* **LinkedIn:** [Myrzabek Sattarov](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME)
+* **LinkedIn:** [Myrzabek Sattarov]([https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME](https://www.linkedin.com/in/myrzabek-sattarov-70b18844a/))
 * **Telegram:** [@jegsnvx](https://t.me/jegsnvx)
